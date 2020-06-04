@@ -1,6 +1,6 @@
 # API Endpoints
 
-Every endpoint is prefixed usually by `/api/v1`.
+Every endpoint is prefixed by `/api/v1`, unless manually changed in source.
 
 #### GET `/documents`
 
