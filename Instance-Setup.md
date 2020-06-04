@@ -1,6 +1,6 @@
-# Instance Setup
+# Spacebin Instance Configuration & Setup
 
-A quick guide on how to setup your very own spacebin server instance!
+This is a quick guide on how to setup a basic spacebin API instance.
 
 ## **Prerequisites**
 
