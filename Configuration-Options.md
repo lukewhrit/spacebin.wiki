@@ -23,6 +23,10 @@ There are two options related to configuring `koa-ratelimit`:
 
 `requests` is the amount of requests that can be made by an IP in the time specified by `every` before rate-limiting starts occurring. The value of `every` is in milliseconds.
 
+### Database Options
+
+...
+
 # Future configuration options
 
 These options **may or may not** be available to users in a future release.
