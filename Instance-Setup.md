@@ -17,24 +17,24 @@ A quick guide on how to setup your very own spacebin server instance!
 
 Now that you've configured your database and have everything else ready, let's setup your instance.
 
-1. First off, you'll need to clone the repository to your machine.
+##### 1. First off, you'll need to clone the repository to your machine.
 
 > ```bash
 > $ git clone https://github.com/spacebin-for-astronauts/spacebin.git spacebin
 > $ cd spacebin
 > ```
 
-2. Explore `src/config.ts` and fill in the appropriate values.
+##### 2. Explore `src/config.ts` and fill in the appropriate values.
 
 > The defaults will probably be mostly fine but it's never a bad idea to double check.
 
-3. Install the baseline packages
+##### 3. Install the baseline packages
 
 > ```bash
 > $ yarn
 > ```
 
-4. Install your database packages
+##### 4. Install your database packages
 
 > Most of these should be pretty self-explanatory and easy to follow. But if you're unsure about something it's always a good idea to read [TypeORM's documentation](https://typeorm.io/#/undefined/installation).
 
@@ -42,7 +42,7 @@ Now that you've configured your database and have everything else ready, let's s
 > $ yarn add (mongodb | mysql | pg | sqlite3 | mssql | sql.js | oracledb)
 > ```
 
-5. Off to the moon!
+##### 5. Off to the moon!
 
 > Just one last step.
 
