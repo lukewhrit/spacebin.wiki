@@ -5,7 +5,7 @@
 | Author        | Name          | Repository    | Stars | Official Client?   | Description | 
 | ------------- | ------------- |:------------- |:-----:|:------------------:|:------------------|
 | 324Luke | Basalt | [View](https://github.com/324Luke/basalt) | 2 | :x: | "Speedy and small Spacebin CLI written in Crystal"
-| Spacebin Core Team | CLI | [View](https://github.com/spacebin-for-astronauts/cli) | 2 | :heavy_check_mark: | The official CLI of Spacebin built |
+| Spacebin Core Team | CLI | [View](https://github.com/spacebin-for-astronauts/cli) | 2 | :heavy_check_mark: | The official CLI of Spacebin built with Rust |
 
 ### Web Clients
 
