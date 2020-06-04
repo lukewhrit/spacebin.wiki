@@ -1,3 +1,53 @@
 # Instance Setup
 
 A quick guide on how to setup your very own spacebin server instance!
+
+## **Prerequisites**
+
+* Git
+* Node.js 10, 12, or 14
+* Yarn
+* A database supported by TypeORM
+
+## Database Setup
+
+...
+
+## Alright, let's get going
+
+Now that you've configured your database and have everything else ready, let's setup your instance.
+
+1. First off, you'll need to clone the repository to your machine.
+
+```bash
+$ git clone https://github.com/spacebin-for-astronauts/spacebin.git spacebin
+$ cd spacebin
+```
+
+2. Explore `src/config.ts` and fill in the appropriate values.
+
+The defaults will probably be mostly fine but it's never a bad idea to double check.
+
+3. Install the baseline packages
+
+```bash
+$ yarn
+```
+
+4. Install your database packages
+
+Most of these should be pretty self-explanatory and easy to follow. But if you're unsure about something it's always a good idea to read [TypeORM's documentation](https://typeorm.io/#/undefined/installation).
+
+```bash
+$ yarn add (mongodb | mysql | pg | sqlite3 | mssql | sql.js | oracledb)
+```
+
+5. Off to the moon!
+
+Just one last step.
+
+```bash
+$ yarn start
+```
+
+Run that and you'll now be able to see the server running on the host and port you configured in step 3 (barring any issues that may arise). By default these values are `0.0.0.0` (If you're interested on what `0.0.0.0` check out[ this article](https://www.lifewire.com/four-zero-ip-address-818384)) and port `7777`.
