@@ -50,4 +50,4 @@ Now that you've configured your database and have everything else ready, let's s
 > $ yarn start
 > ```
 
-> Run that and you'll now be able to see the server running on the host and port you configured in step 3 (barring any issues that may arise). By default these values are `0.0.0.0` (If you're interested on what `0.0.0.0` check out[ this article](https://www.lifewire.com/four-zero-ip-address-818384)) and port `7777`.
+> Run that and you'll now be able to see the server running on the host and port you configured in step 3 (barring any issues that may arise). By default these values are host `0.0.0.0` and port `7777`.
