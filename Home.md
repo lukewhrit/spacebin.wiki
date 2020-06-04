@@ -20,4 +20,4 @@ Welcome to the official spacebin wiki! Here you can find various information and
 
 ## Community
 
-...
+* You can talk to our great community on [Discord](https://discord.com/invite/hXxBtMJ).
