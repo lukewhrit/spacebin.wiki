@@ -1,0 +1,1 @@
+There are currently no public instances of spacebin.
