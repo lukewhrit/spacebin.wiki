@@ -10,7 +10,7 @@
 
 Welcome to the official spacebin wiki! Here you can find various information and resources all related to the Spacebin project. More specifically you'll find topics like known clients, server setup instructions and even contributing guides.
 
-## Getting Startted
+## Getting Started
 
 ...
 
