@@ -31,7 +31,7 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 * `content (type: String)`
 	* **Description:** The content of the requested document.
 	* **Max Length:** Set in Config (Default: 400,000 chars)
-	* **Min Length:** 2 char(s)
+	* **Min Length:** 2 chars
 	* **Notes:** New lines are encoded with a `\n`
 
 #### cURL
