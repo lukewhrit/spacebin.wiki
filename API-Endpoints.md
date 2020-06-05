@@ -12,9 +12,7 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 
 * `key (type: String)`
 	* **Required:** True
-	* **Max Length:** Set in Config (Default: 12)
-	* **Min Length:** Set in Config (Default: 12)
-
+	* **Length:** Set in Config (Default: 12)
 
 #### cURL
 
