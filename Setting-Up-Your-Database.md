@@ -33,4 +33,4 @@ This is currently done via the `src/controllers/database.controller.ts` file. Ev
 
 Go to [this (`Connection/Connection Options`)](https://typeorm.io/#/connection-options) page of the TypeORM docs and find the appropriate section for your database.
 
-
+After getting your database properly configured in TypeORM, we'll handle all the other configuration like setting up tables, etc.
