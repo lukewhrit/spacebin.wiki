@@ -2,7 +2,7 @@
 
 First off, make sure you have a supported database. Spacebin uses TypeORM so you'll (most likely) have one.
 
-Spacebin supports:
+### Spacebin supports:
   * **MySQL**
   * **MariaDB**
   * **PostgreSQL** (Recommended for larger instances)
