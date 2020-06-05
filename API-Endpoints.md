@@ -1,7 +1,30 @@
-# API Endpoints
+Every endpoint on a standard instance is prefixed by `/api/v1`.
 
-Every endpoint is prefixed by `/api/v1`, unless manually changed in source.
+### `GET /documents`
 
-#### GET `/documents`
+#### Body
 
-#### POST `/documents`
+```json
+{
+	"key": "..."
+}
+```
+
+* `key (type: String)`
+	* **Required:** True
+	* **Max Length:** Set in Config (Default: 12)
+	* **Min Length:** Set in Config (Default: 12)
+
+
+#### cURL
+
+```bash
+curl --request GET \
+  --url http://localhost:7777/api/v1/document \
+  --header 'content-type: application/json' \
+  --data '{
+	"key": "..."
+  }'
+```
+
+### `POST /documents`
