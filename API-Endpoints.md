@@ -2,7 +2,7 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 
 ### `GET /documents`
 
-#### Body
+#### Request Body
 
 ```json
 {
@@ -15,7 +15,7 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 	* **Required:** True
 	* **Length:** Set in Config (Default: 12)
 
-#### Response
+#### Response Body
 
 ```json
 {
