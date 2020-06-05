@@ -11,7 +11,7 @@ This is a quick guide on how to setup a basic spacebin API instance.
 
 ## Database Setup
 
-...
+Check out the [Database Setup Guide](https://github.com/spacebin-for-astronauts/spacebin/wiki/Setting-Up-Your-Database) section of this wiki for instructions on how to setup your database. 
 
 ## Alright, let's get going
 
