@@ -20,7 +20,7 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 ```json
 {
 	"id": "...",
-	"
+	"content": "..."
 }
 ```
 
