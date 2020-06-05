@@ -1,1 +1,1 @@
-🚀🔭 text sharing for the final frontier 
+:telescope::rocket: text sharing for the final frontier. Content of this wiki is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
