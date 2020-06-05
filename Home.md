@@ -23,6 +23,7 @@ Welcome to the official spacebin wiki! Here you can find various information and
 * [Instance Setup Guide](https://github.com/spacebin-for-astronauts/spacebin/wiki/Instance-Setup)
 * [List of Known Clients](https://github.com/spacebin-for-astronauts/spacebin/wiki/Known-Clients)
 * [List of Public Instances](https://github.com/spacebin-for-astronauts/spacebin/wiki/Public-Instances)
+* [Database Setup Guide](https://github.com/spacebin-for-astronauts/spacebin/wiki/Setting-Up-Your-Database)
 
 ## Community
 
