@@ -12,7 +12,7 @@ Welcome to the official spacebin wiki! Here you can find various information and
 
 ## Getting Started
 
-* You probably came here looking for the Instance Setup section: You can find that [here].(https://github.com/spacebin-for-astronauts/spacebin/wiki/Instance-Setup)
+* You probably came here looking for the Instance Setup section: You can find that [here](https://github.com/spacebin-for-astronauts/spacebin/wiki/Instance-Setup).
 * This wiki houses a lot of content. You can find a list of it all at the [Table of Contents](#table-of-contents).
 
 ## Table of Contents
