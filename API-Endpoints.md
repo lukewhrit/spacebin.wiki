@@ -46,3 +46,45 @@ curl --request GET \
 ```
 
 ### `POST /documents`
+
+#### Request Body
+
+```json
+{
+	"content": "..."
+}
+```
+
+* `content (type: String)`
+	* **Description:** The content of the requested document.
+	* **Max Length:** Set in Config (Default: 400,000 chars)
+	* **Min Length:** 2 chars
+
+#### Response Body
+
+```json
+{
+	"id": "...",
+	"content": "..."
+}
+```
+
+* `id (type: String)`
+	* **Description:** Key/id associated with document.
+	* **Length:** Set in Config (Default: 12 chars)
+* `content (type: String)`
+	* **Description:** The content of the requested document.
+	* **Max Length:** Set in Config (Default: 400,000 chars)
+	* **Min Length:** 2 chars
+	* **Notes:** New lines are encoded with a `\n`. Will always be the same as the key parameter in request body.
+
+#### cURL
+
+```bash
+curl --request POST \
+  --url http://localhost:7777/api/v1/document \
+  --header 'content-type: application/json' \
+  --data '{
+	"content": "..."
+  }'
+```
