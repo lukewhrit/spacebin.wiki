@@ -1,7 +1,7 @@
 ## Spacebin
 
-* [Home (You are here)](https://github.com/spacebin-for-astronauts/spacebin/wiki)
-* Setting up an instance
+* [Home](https://github.com/spacebin-for-astronauts/spacebin/wiki)
+* **Setting up an instance**
 	* [Instance Setup Guide](https://github.com/spacebin-for-astronauts/spacebin/wiki/Instance-Setup)
 	* [Configuration Options](https://github.com/spacebin-for-astronauts/spacebin/wiki/Configuration-Options)
 	* [Database Setup Guide](https://github.com/spacebin-for-astronauts/spacebin/wiki/Setting-Up-Your-Database)
