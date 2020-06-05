@@ -1,4 +1,4 @@
-**Spacebin will default to [SQLite](https://sqlite.org) if no other database is specified.**
+> **Spacebin will default to [SQLite](https://sqlite.org) if no other database is specified.**
 
 First off, make sure you have a supported database. Spacebin uses TypeORM so you'll (most likely) have one.
 
