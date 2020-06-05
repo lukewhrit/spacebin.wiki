@@ -10,8 +10,6 @@
 
 Welcome to the official spacebin wiki! Here you can find various information and resources all related to the Spacebin project. More specifically you'll find topics like known clients, server setup instructions and even contributing guides.
 
-Test
-
 ## Getting Started
 
 * You probably came here looking for the Instance Setup section: You can find that [here].(https://github.com/spacebin-for-astronauts/spacebin/wiki/Instance-Setup)
