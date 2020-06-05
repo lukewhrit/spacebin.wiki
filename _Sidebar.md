@@ -1,4 +1,4 @@
-## Spacebin
+## :rocket: :milky_way: Spacebin
 
 * [**Home**](https://github.com/spacebin-for-astronauts/spacebin/wiki)
 * **Setting up an instance**
