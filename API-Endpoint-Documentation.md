@@ -8,12 +8,12 @@ All requests are JSON, therefore they must all include a `Content-Type` header w
 
 ```json
 {
-	"key": "..."
+	"id": "..."
 }
 ```
 
-* `key (type: String)`
-	* **Description**: Key/id associated with document.
+* `id (type: String)`
+	* **Description**: ID associated with document.
 	* **Required:** True
 	* **Length:** Set in Config (Default: 12)
 
@@ -27,7 +27,7 @@ All requests are JSON, therefore they must all include a `Content-Type` header w
 ```
 
 * `id (type: String)`
-	* **Description:** Key/id associated with document.
+	* **Description:** ID associated with document.
 	* **Length:** Set in Config (Default: 12 chars)
 	* **Notes:** Will always be the same as the key parameter in request body.
 * `content (type: String)`
