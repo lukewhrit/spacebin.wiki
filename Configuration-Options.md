@@ -2,7 +2,7 @@
 
 * `host (String)`: host to serve on
 * `port (Number)`: port to serve on
-* `keyLength (Number)`: length of keys to generate
+* `idLength (Number)`: length of ids to generate
 * `maxDocumentLength (Number)`: max age of documents
 * `staticMaxAge (Number)`: max age of static assets
 * `useBrotli (Boolean)`: to use brotli or to not use brotli
