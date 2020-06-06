@@ -23,7 +23,7 @@ Welcome to the official spacebin wiki! Here you can find various information and
 	* [Configuration Options](https://github.com/spacebin-for-astronauts/spacebin/wiki/Configuration-Options)
 	* [Database Setup Guide](https://github.com/spacebin-for-astronauts/spacebin/wiki/Setting-Up-Your-Database)
 * [List of Known Clients](https://github.com/spacebin-for-astronauts/spacebin/wiki/Known-Clients)
-* [API Endpoint Documentation](https://github.com/spacebin-for-astronauts/spacebin/wiki/API-Endpoints)
+* [API Endpoint Documentation](https://github.com/spacebin-org/spacebin/wiki/API-Endpoint-Documentation)
 * [List of Public Instances](https://github.com/spacebin-for-astronauts/spacebin/wiki/Public-Instances)
 
 ## Community
