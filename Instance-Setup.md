@@ -5,8 +5,8 @@ This is a quick guide on how to setup a basic spacebin API instance.
 ## **Prerequisites**
 
 * A system with at least the following hardware:
-	* **Memory:** This depends on your instance, however Spacebin is very light-weight **40MB** is most likely more than enough.
-	* **Storage:** ~300MB
+	* **Memory:** ~40MB for a starter instance.
+	* **Storage:** ~350MB. This figure includes the size of `node_modules`, and the source of Spacebin.
 	* **CPU:** Almost any modern (and maybe some older ones as well) CPU will work.
 * Git
 * Node.js 10, 12, or 14
