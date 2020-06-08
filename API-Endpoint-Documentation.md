@@ -2,15 +2,9 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 
 All requests are JSON, therefore they must all include a `Content-Type` header with a value of `application/json`.
 
-### `GET /documents`
+### `GET /documents/<id>`
 
-#### Request Body
-
-```json
-{
-	"id": "..."
-}
-```
+#### Request Parameters
 
 * `id (type: String)`
 	* **Description**: ID associated with document.
