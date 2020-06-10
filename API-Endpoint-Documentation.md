@@ -2,7 +2,7 @@ Every endpoint on a standard instance is prefixed by `/api/v1`.
 
 All requests are JSON, therefore they must all include a `Content-Type` header with a value of `application/json`.
 
-### `GET /documents/<id>`
+### `GET /document/<id>`
 
 #### Request Parameters
 
@@ -37,7 +37,7 @@ curl --request GET \
   --url http://localhost:7777/api/v1/document/<id>
 ```
 
-### `POST /documents`
+### `POST /document`
 
 #### Request Body
 
