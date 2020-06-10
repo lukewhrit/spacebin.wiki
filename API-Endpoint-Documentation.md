@@ -32,9 +32,10 @@ All requests are JSON, therefore they must all include a `Content-Type` header w
 
 #### cURL
 
-```bash
+```
 curl --request GET \
-  --url http://localhost:7777/api/v1/document/```**`ER1k5SUMyFL3`**
+  --url http://localhost:7777/api/v1/document/<id>
+```
 
 ### `POST /documents`
 
