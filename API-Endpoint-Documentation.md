@@ -16,7 +16,8 @@ All requests are JSON, therefore they must all include a `Content-Type` header w
 ```json
 {
 	"id": "...",
-	"content": "..."
+	"content": "...",
+	"dateCreated": "..."
 }
 ```
 
@@ -29,6 +30,8 @@ All requests are JSON, therefore they must all include a `Content-Type` header w
 	* **Max Length:** Set in Config (Default: 400,000 chars)
 	* **Min Length:** 2 chars
 	* **Notes:** New lines are encoded with a `\n`
+* `dateCreated (type: String/Date)`
+	* **Description:** The timestamp the document was created.
 
 #### cURL
 
