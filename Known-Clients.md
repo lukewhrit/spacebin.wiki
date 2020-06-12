@@ -2,11 +2,11 @@
 
 ### Command Line Clients
 
-| Author       | Name        | Repository   | Offical?  | Description | 
-| -------------|-------------|:------------ |:---------:|:------------|
-| 324Luke | Basalt | [View](https://github.com/324Luke/basalt) | :x: | Speedy and small Spacebin CLI written in Crystal
-| Spacebin Core Team | CLI | [View](https://github.com/spacebin-for-astronauts/cli) | :heavy_check_mark: | The official CLI of Spacebin built with Rust |
-
+| Author             | Name       | Official?          | Platforms         | Description                                        | Repository                                       |
+|--------------------|------------|--------------------|-------------------|----------------------------------------------------|--------------------------------------------------|
+| Spacebin Core Team | `cli`      | :heavy_check_mark: | *nix, macOS       | Fast and recommended terminal client built in Rust | [View](https://github.com/spacebin-org/cli)      |
+| Luke Whrit         | `basalt`   | :x:                | *nix, macOS & WSL | Lightweight and small client written in Crystal    | [View](https://github.com/lukewhrit/basalt)      |
+| Winspace Team      | `winspace` | :x:                | Windows           | Ruby client written for full Windows support       | [View](https://github.com/spacebin-org/winspace) |
 ### Web Clients
 
 | Author        | Name          | Repository     | Official? | Description | 
