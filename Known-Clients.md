@@ -9,6 +9,6 @@
 
 ### Web Clients
 
-| Author        | Name          | Repository     | Official Client? | Description | 
+| Author        | Name          | Repository     | Official? | Description | 
 | ------------- | ------------- | :------------- |:----------------:|:----------- |
 | Spacebin Core Team | Frontend | [View](https://github.com/spacebin-for-astronauts/frontend) | :heavy_check_mark: | The official web interface of Spacebin |
